@@ -1,5 +1,5 @@
 name = "DateTimeX-Moment"
-badges = ["travis"]
+badges = ["github-actions/test.yml"]
 authority="cpan:KARUPA"
 
 module_maker="ModuleBuildTiny"
