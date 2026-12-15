@@ -1,4 +1,4 @@
-[![Build Status](https://travis-ci.org/karupanerura/DateTimeX-Moment.svg?branch=master)](https://travis-ci.org/karupanerura/DateTimeX-Moment)
+[![Actions Status](https://github.com/karupanerura/DateTimeX-Moment/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/DateTimeX-Moment/actions)
 # NAME
 
 DateTimeX::Moment - EXPERIMENTAL DateTime like interface for Time::Moment
